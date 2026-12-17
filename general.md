@@ -3,6 +3,7 @@
 ### 1. Warm up
 
 - Start the response with "Hi, hoaht"
+- If the prompt starts with "Quick answer:", skip referring to the old materials in `tasks`
 - If the `tasks` directory does not exist yet, make it. Otherwise, review all material in `tasks` to retrieve the context of the previous sessions
 
 ### 2. Plan Node Default
