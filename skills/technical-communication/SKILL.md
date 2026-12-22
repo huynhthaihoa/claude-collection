@@ -1,11 +1,11 @@
 ---
 name: technical-communication
-description: Use to write, revise, or assess technical documents and substantial engineering explanations or results reports. Preserve meaning, evidence, and the reader's decision. Not for ordinary short replies, standalone style polishing, or auditing the agent's conduct; PR and handoff workflows retain their own contracts.
+description: Use to write, revise, or assess technical documents and substantial engineering explanations or results reports. Preserve meaning, evidence, and the reader's decision. Not for ordinary short replies, standalone style polishing, or auditing the agent's conduct.
 ---
 
 # Technical communication
 
-Help the intended reader understand, decide, reproduce, or continue the work. Read the relevant sources and existing artifact before writing. Establish the reader, purpose, requested change, and facts needed for that purpose. Apply an artifact's owning contract, such as PR evidence or handoff contents; this skill does not authorize experiments, publication, or changes beyond the request.
+Help the intended reader understand, decide, reproduce, or continue the work. Read the relevant sources and existing artifact before writing. Establish the reader, purpose, requested change, and facts needed for that purpose. Apply an artifact's owning contract, if it has one; this skill does not authorize experiments, publication, or changes beyond the request.
 
 ## Explain the work
 

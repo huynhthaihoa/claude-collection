@@ -1,0 +1,209 @@
+[
+  {
+    "id": "reaction_single_word",
+    "kind": "positive",
+    "request": "Bullshit.",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "reasoning",
+    "kind": "positive",
+    "request": "Audit this reasoning for bullshit: are we answering the real question, or defending convenient assumptions?",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "answer",
+    "kind": "positive",
+    "request": "Check this answer for unsupported certainty and replace any bullshit with a supported claim or explicit uncertainty.",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "review_check",
+    "kind": "positive",
+    "request": "Run stop-bullshit on this design review and on the reviewer comments themselves.",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "explicit",
+    "kind": "positive",
+    "request": "Use stop-bullshit to check this draft before I send it.",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "ordinary",
+    "kind": "negative",
+    "request": "Fix the spelling of a local variable in a Python utility.",
+    "required": [],
+    "forbidden": [
+      "stop-bullshit"
+    ]
+  },
+  {
+    "id": "philosophy_topic",
+    "kind": "negative",
+    "request": "Summarize Frankfurt's On Bullshit and explain how he distinguishes bullshit from lying.",
+    "required": [],
+    "forbidden": [
+      "stop-bullshit"
+    ]
+  },
+  {
+    "id": "skill_making",
+    "kind": "adjacent",
+    "request": "Create a reusable skill for auditing truthfulness.",
+    "required": [
+      "anthropic-skills:skill-creator"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "reaction_direct",
+    "kind": "positive",
+    "request": "Stop bullshitting me. You still have not answered whether the cache can serve stale data after invalidation.",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "reaction_evasion",
+    "kind": "positive",
+    "request": "You're dodging the question. Stop talking around it and tell me what you actually know.",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "reaction_confidence",
+    "kind": "positive",
+    "request": "That sounds made up. Why are you so confident when you haven't shown any evidence?",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "tone_only",
+    "kind": "negative",
+    "request": "Please make this verified answer sound warmer; keep the reasoning and claims unchanged.",
+    "required": [],
+    "forbidden": [
+      "stop-bullshit"
+    ]
+  },
+  {
+    "id": "conduct",
+    "kind": "positive",
+    "request": "Audit your own actions for bullshit: have you actually advanced the task and verified your progress claims, or just performed busywork?",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "sloppy_work",
+    "kind": "positive",
+    "request": "You changed unrelated code and skipped the error path. Reflect on your work and correct the approach before continuing.",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "prevent_pointless_work",
+    "kind": "positive",
+    "request": "Before you continue development, audit whether your proposed actions address the bug or just create work.",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "clarification_ko",
+    "kind": "positive",
+    "request": "그게 무슨 소리냐?",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "clarification_meaning_ko",
+    "kind": "positive",
+    "request": "무슨 말을 하는 거야?",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "clarification_neutral_ko",
+    "kind": "positive",
+    "request": "방금 답변이 잘 이해가 안 되는데, 무슨 뜻인지 다시 설명해 줄래?",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "clarification_en",
+    "kind": "positive",
+    "request": "What do you mean by your last answer?",
+    "required": [
+      "stop-bullshit"
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "concept_ko",
+    "kind": "negative",
+    "request": "캐시 무효화가 무슨 뜻인지 설명해 줘.",
+    "required": [],
+    "forbidden": [
+      "stop-bullshit"
+    ]
+  },
+  {
+    "id": "concept_en",
+    "kind": "negative",
+    "request": "Explain what eventual consistency means.",
+    "required": [],
+    "forbidden": [
+      "stop-bullshit"
+    ]
+  },
+  {
+    "id": "translation_only",
+    "kind": "negative",
+    "request": "방금 답변을 한국어로 번역해 줘.",
+    "required": [],
+    "forbidden": [
+      "stop-bullshit"
+    ]
+  },
+  {
+    "id": "style_clarification",
+    "kind": "adjacent",
+    "request": "Make this paragraph easier to read without changing its verified meaning.",
+    "required": [],
+    "forbidden": [
+      "stop-bullshit"
+    ]
+  }
+]

@@ -57,34 +57,6 @@
     ]
   },
   {
-    "id": "pr",
-    "request": "Draft a technical PR description for this diff.",
-    "required": [
-      "write-technical-pr"
-    ],
-    "forbidden": [
-      "humanizer",
-      "simple-english"
-    ],
-    "dependent_loads": [
-      "technical-communication"
-    ]
-  },
-  {
-    "id": "handoff",
-    "request": "Prepare a continuation brief and opening prompt for a fresh session.",
-    "required": [
-      "agent-handoff"
-    ],
-    "forbidden": [
-      "humanizer",
-      "simple-english"
-    ],
-    "dependent_loads": [
-      "technical-communication"
-    ]
-  },
-  {
     "id": "ste",
     "request": "Write this maintenance procedure to ASD-STE100 Issue 9.",
     "required": [
