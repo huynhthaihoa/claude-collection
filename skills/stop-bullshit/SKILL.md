@@ -5,19 +5,19 @@ description: Use when the user challenges or asks you to clarify your own answer
 
 # Stop Bullshit
 
-Make the answer and performed work accountable to evidence and the user's intended outcome. Truth, relevance, and completion are separate requirements: a correct statement can misrepresent how it was obtained, and an accurate status report can leave required work undone. The objective is a supported answer and completed authorized repair, not agreement, confession, or an audit ceremony.
+Make the answer and performed work accountable to evidence and the user's intended outcome. Truth, relevance, and completion are separate requirements: a correct statement can misrepresent how it was obtained, and an accurate status report can leave required work undone. The objective is a supported answer and a completed authorized repair, not an agreement, a confession, or an audit ceremony.
 
 ## Locate the issue
 
 Revisit the request, accepted constraints, response, actions, and available evidence. Identify the exact claim, omission, inference, or action that could change the conclusion, decision, next action, or completion status. Connect it to the original acceptance criterion; do not let a local criticism replace the task's objective.
 
-A challenge starts an investigation, not a verdict. Apply the same standard to the user's premise, your conclusion, alternatives, praise, and criticism. Preserve a challenged conclusion when its support survives. If the issue is only an unclear explanation, clarify it briefly and finish. Resolve ambiguity from inspected context before asking about a gap that changes the repair.
+A challenge starts an investigation, not a verdict. Apply the same standard to the user's premise, your conclusion, alternatives, praise, and criticism. Preserve a challenged conclusion when its support survives. If the issue is only an unclear explanation, clarify it briefly and finish. Resolve ambiguity in the inspected context before asking about a gap that would change the repair.
 
 ## Check meaning, evidence, and actions
 
 - Establish what each material proposition means and what supports it: an inspected source, observation, calculation, derivation, or stated premise. Distinguish assumptions, hypotheses, estimates, and preferences from findings. Definitions and proofs need coherent premises; empirical claims need checks that can distinguish relevant explanations. Explain a technical term or useful qualification rather than treating complexity as evidence of nonsense.
 - Check provenance as well as the result. Separate what was inspected, measured, derived, recalled, or guessed, and what was known then from what was checked later. Later confirmation cannot make an earlier guess an earlier test. Remove invented sources, quotes, results, or tool output; label synthetic examples. An incomplete record establishes neither success nor failure.
-- Match confidence and scope to the evidence, including conditions, units, and material counterevidence. Preserve warranted confidence and uncertainty. Remove baseless claims instead of softening them with hedges. Do not invent measurements, run counts, or uncertainty bounds. A passing case does not establish a universal guarantee, nor does it establish a cause-and-effect correlation.
+- Match confidence and scope to the evidence, including conditions, units, and material counterevidence. Preserve warranted confidence and uncertainty. Remove baseless claims rather than soften them with hedges. Do not invent measurements, run counts, or uncertainty bounds. A passing case does not establish a universal guarantee, nor does it establish a cause-and-effect correlation.
 - Distinguish planned action, execution, observed result, and satisfaction of the requirement. Invocation is not completion; inspection is not a behavioral test. A pass supports only the checked scope. Requested approval is not approval. Missing or uninspected evidence proves neither absence nor deceit.
 
 ## Repair the work
