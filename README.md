@@ -56,16 +56,27 @@ These files provide operational instructions for working with AI agents and team
 │   └── version-control.md
 ├── skills/
 │   ├── i-have-adhd/
+│   │   ├── LICENSE
 │   │   └── SKILL.md
 │   ├── stop-bullshit/
 │   │   ├── SKILL.md
-│   │   └── source-distinctions.md
+│   │   ├── source-distinctions.md
+│   │   └── evals/
+│   │       ├── README.md
+│   │       ├── behavior.json
+│   │       └── routing.json
 │   ├── supervisor/
 │   │   └── SKILL.md
 │   └── technical-communication/
+│       ├── LICENSE
 │       ├── SKILL.md
 │       └── evals/
-│           └── README.md
+│           ├── README.md
+│           ├── build_guidance.py
+│           ├── cases.json
+│           ├── routing.json
+│           ├── run_pilot.py
+│           └── test_runner.py
 └── .gitignore
 ```
 
@@ -136,6 +147,10 @@ It is best used as a prompt library and operational reference rather than as a s
 ## License
 
 This repository does not currently include an explicit license file. If you plan to reuse or redistribute these prompts outside a personal or internal workflow, verify whether you need to add a suitable open-source license.
+
+Exception: `skills/i-have-adhd/` is adapted from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (commit 658a9d0, modified) and is distributed under the MIT License, Copyright (c) 2026 Ayoub Ghriss. See [`skills/i-have-adhd/LICENSE`](skills/i-have-adhd/LICENSE).
+
+Exception: `skills/technical-communication/` is adapted from [preference-kim/my-claude-skills](https://github.com/preference-kim/my-claude-skills) (commit 3dcb58e, modified) and is distributed under the MIT License, Copyright (c) 2026 preference-kim. See [`skills/technical-communication/LICENSE`](skills/technical-communication/LICENSE).
 
 ## Contribution
 

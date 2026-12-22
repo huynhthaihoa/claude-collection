@@ -6,6 +6,7 @@ license: MIT
 metadata:
   tags: "ADHD, Output Style, Productivity, Formatting"
   category: "productivity"
+  source: "https://github.com/ayghri/i-have-adhd (commit 658a9d0), modified"
 ---
 
 # i-have-adhd

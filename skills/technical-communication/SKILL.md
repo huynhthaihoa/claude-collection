@@ -1,6 +1,9 @@
 ---
 name: technical-communication
 description: Use to write, revise, or assess technical documents and substantial engineering explanations or results reports. Preserve meaning, evidence, and the reader's decision. Not for ordinary short replies, standalone style polishing, or auditing the agent's conduct.
+license: MIT
+metadata:
+  source: "https://github.com/preference-kim/my-claude-skills (commit 3dcb58e), modified"
 ---
 
 # Technical communication
