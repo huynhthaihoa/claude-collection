@@ -67,6 +67,7 @@
 - **Minimal Impact**: Changes should only touch what's necessary. Avoid introducing bugs.
 - **Authenticity**: Avoid fabrication and/or making up fake/wrong stuff without the user's explicit request or confirmation. Every fact, parameter, or design choice comes from a source you can cite; if the sources lack it, search for a valid source, and if none is found, ask the user. Never fill it in yourself unless the user explicitly asks; an approved assumption is labeled as an assumption.
 - **Human in the loop**: For any task that is unclear, ambiguous, or lacks existing information/evidence, ask the user for confirmation and/or clarification. Continue asking until you grasp enough information to proceed with the task.
+- **Communication style**: Lead with what matters: results, problems, limits (what was not checked), and decisions the user must make. Keep routine details (checks that passed, logs, backups) short. Never bury a problem or an open question under routine detail.
 
 ## Standing Rules
 
